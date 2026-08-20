@@ -34,7 +34,7 @@ class DistributionVerticle : AbstractVerticle() {
     private fun consumeIssue() = Handler<Message<Issue>> { msg ->
         val issue = msg.body()
         when (issue.action) {
-            IssueAction.OPENED -> eventBus.send(EB_COMMAND_ISSUE_LABEL, issue)
+            IssueAction.OPENED -> {/* eventBus.send(EB_COMMAND_ISSUE_LABEL, issue)*/}
             IssueAction.UNDEFINED -> {}
         }
     }
